@@ -3,9 +3,15 @@
 発表中に、キーを押している間だけ放送禁止音風の「ピー」を鳴らすMac用アプリです。
 Xの森のリポジトリとは独立しています。
 
+## ダウンロード
+
+[ピー音スイッチをダウンロード（Apple Silicon Mac）](https://github.com/Saber5656/pie/raw/refs/heads/main/dist/pie-macos-arm64.zip)
+
+macOS 13以降のApple Silicon Mac向けです。ZIPを展開すると `ピー音スイッチ.app` が入っています。ソースからビルドする手順は下記を参照してください。
+
 ## 使い方
 
-1. `dist/ピー音スイッチ.app` を開きます。
+1. 展開した `ピー音スイッチ.app` を開きます。
 2. スライドを表示します。
 3. **Control + Option + B（⌃⌥B）を押し続ける**と鳴り、離すと止まります。
 
@@ -34,4 +40,4 @@ open dist/ピー音スイッチ.app
 Command Line ToolsのみのMacでも検証できるよう、テスト実行にXCTestは使っていません。
 GUI起動時に `--diagnostics` を付けると、キーの押下・解放と再生状態を標準出力に記録します。
 
-アプリはローカルでアドホック署名しています。外部への公開・配布はしていません。
+配布アプリはアドホック署名で、AppleのDeveloper ID署名・公証はありません。
